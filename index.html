@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>V R Sujitha — Software Developer &amp; MCA Candidate</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta
+    name="description"
+    content="Editorial portfolio of V R Sujitha — Computer Science graduate and MCA candidate crafting clean, practical mobile and web applications with Flutter, Dart, Firebase, and Python."
+  />
+  <meta name="theme-color" content="#F4F0EA" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Champagne Dust & Silk Light Canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Custom Editorial Cursor -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
+    <span class="cursor-label" id="cursor-label"></span>
+  </div>
+
+  <!-- Subtle Top Reading Progress Hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ==================== EDITORIAL NAVIGATION ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="monogram" data-cursor="Top" aria-label="V R Sujitha Home">
+        <svg class="brand-crest" width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M5 27V15C5 8.925 9.925 4 16 4C22.075 4 27 8.925 27 15V27" stroke="#B69B74" stroke-width="1.6"/>
+          <path d="M16 8.5L17.4 12.6L21.5 14L17.4 15.4L16 19.5L14.6 15.4L10.5 14L14.6 12.6L16 8.5Z" fill="#5E6856"/>
+          <circle cx="16" cy="24" r="1.5" fill="#B69B74"/>
+        </svg>
+        <span class="monogram-letters"><span>V</span><span class="mono-s">S</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Expertise</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#certifications" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-ornament" aria-hidden="true">
+        <span class="hairline"></span>
+        <span class="sparkle">✦</span>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobile-menu-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <a href="#work" class="mobile-link">Selected Work</a>
+      <a href="#about" class="mobile-link">About Me</a>
+      <a href="#skills" class="mobile-link">Tools &amp; Expertise</a>
+      <a href="#journey" class="mobile-link">Academic Journey</a>
+      <a href="#certifications" class="mobile-link">Certifications</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="assets/VR_Sujitha_Resume.pdf" download="V_R_Sujitha_Resume.pdf" class="mobile-link accent-link">Download Resume PDF</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+      <!-- Botanical Olive Branch Silhouette (Parallax) -->
+      <svg class="botanical-branch parallax-el" data-speed="0.14" viewBox="0 0 220 420" fill="none" aria-hidden="true">
+        <path d="M210 15C155 110 120 215 95 405" stroke="#5E6856" stroke-width="2.2" stroke-opacity="0.38" />
+        <ellipse cx="162" cy="72" rx="44" ry="15" transform="rotate(-24 162 72)" fill="#5E6856" fill-opacity="0.22" />
+        <ellipse cx="118" cy="112" rx="42" ry="14" transform="rotate(18 118 112)" fill="#5E6856" fill-opacity="0.28" />
+        <ellipse cx="152" cy="166" rx="46" ry="15" transform="rotate(-20 152 166)" fill="#4A5443" fill-opacity="0.26" />
+        <ellipse cx="96" cy="212" rx="40" ry="14" transform="rotate(22 96 212)" fill="#5E6856" fill-opacity="0.24" />
+        <ellipse cx="138" cy="264" rx="42" ry="14" transform="rotate(-18 138 264)" fill="#5E6856" fill-opacity="0.2" />
+        <ellipse cx="86" cy="316" rx="36" ry="12" transform="rotate(20 86 316)" fill="#4A5443" fill-opacity="0.18" />
+      </svg>
+
+      <div class="container hero-grid">
+        <!-- Left Editorial Typography Column -->
+        <div class="hero-copy reveal-clip">
+          <div class="hero-kicker-row">
+            <svg class="title-emblem" width="22" height="22" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <circle cx="14" cy="14" r="12.5" stroke="#B69B74" stroke-width="1.2"/>
+              <path d="M14 5.5L15.8 12.2L22.5 14L15.8 15.8L14 22.5L12.2 15.8L5.5 14L12.2 12.2L14 5.5Z" fill="#5E6856"/>
+            </svg>
+            <p class="hero-script">Hello, I’m</p>
+          </div>
+          <h1 class="hero-name">
+            V R<br />SUJITHA
+          </h1>
+          <p class="hero-role">SOFTWARE DEVELOPER &amp; MCA CANDIDATE</p>
+          <p class="hero-blurb">
+            Passionate Computer Science graduate pursuing a Master of Computer Applications at Amrita Vishwa Vidyapeetham — crafting clean, practical mobile and web experiences with Flutter, Dart, Firebase, and Python.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn-editorial magnetic" data-cursor="Explore">
+              <span>VIEW MY WORK</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a
+              href="assets/VR_Sujitha_Resume.pdf"
+              download="V_R_Sujitha_Resume.pdf"
+              class="btn-outline magnetic"
+              data-cursor="PDF"
+            >
+              <span>DOWNLOAD RESUME</span>
+            </a>
+            <a
+              href="https://github.com/suji-6"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline magnetic"
+              data-cursor="GitHub"
+            >
+              <span>GITHUB • SUJI-6</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Arched Portrait Column -->
+        <div class="hero-portrait-wrap reveal" data-delay="120">
+          <div class="arch-stage" id="arch-tilt">
+            <div class="arch-outline" aria-hidden="true"></div>
+            <div class="arch-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of V R Sujitha outdoors beside calm waters"
+                class="arch-img"
+              />
+              <div class="arch-sheen" aria-hidden="true"></div>
+            </div>
+
+            <!-- Rotating Circular Editorial Stamp -->
+            <div class="circular-stamp parallax-el" data-speed="-0.08" aria-hidden="true">
+              <svg viewBox="0 0 140 140" class="stamp-svg">
+                <defs>
+                  <path id="stampCircle" d="M 70, 70 m -50, 0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0" />
+                </defs>
+                <text class="stamp-text">
+                  <textPath href="#stampCircle" startOffset="0%">
+                    THOUGHTFUL CODE • FLUTTER &amp; WEB • KERALA •
+                  </textPath>
+                </text>
+              </svg>
+              <span class="stamp-center">✦</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sage Olive Metrics Ribbon -->
+      <div class="container">
+        <div class="metrics-ribbon reveal" data-delay="160">
+          <div class="ribbon-item">
+            <span class="ribbon-icon" aria-hidden="true">✦</span>
+            <div>
+              <strong class="ribbon-num">MCA</strong>
+              <span class="ribbon-label">AMRITA VISHWA VIDYAPEETHAM</span>
+            </div>
+          </div>
+          <div class="ribbon-divider" aria-hidden="true"></div>
+          <div class="ribbon-item">
+            <span class="ribbon-icon" aria-hidden="true">⚡</span>
+            <div>
+              <strong class="ribbon-num">VOLTCARE</strong>
+              <span class="ribbon-label">FLUTTER &amp; FIREBASE BUILD</span>
+            </div>
+          </div>
+          <div class="ribbon-divider" aria-hidden="true"></div>
+          <div class="ribbon-item">
+            <span class="ribbon-icon" aria-hidden="true">◈</span>
+            <div>
+              <strong class="ribbon-num">5+</strong>
+              <span class="ribbon-label">VERIFIED CERTIFICATIONS</span>
+            </div>
+          </div>
+          <div class="ribbon-divider" aria-hidden="true"></div>
+          <div class="ribbon-item">
+            <span class="ribbon-icon" aria-hidden="true">⌘</span>
+            <div>
+              <strong class="ribbon-num">KERALA</strong>
+              <span class="ribbon-label">INDIA • OPEN TO PROJECTS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SELECTED PROJECTS (3-CARD EDITORIAL ROW) ==================== -->
+    <section id="work" class="section container">
+      <div class="section-header-row reveal">
+        <div>
+          <span class="eyebrow">SELECTED</span>
+          <h2 class="section-serif">PROJECTS <span class="sparkle-gold">✦</span></h2>
+        </div>
+        <button type="button" class="text-action" id="open-voltcare-sim" data-cursor="Simulate">
+          <span>LAUNCH VOLTCARE SIMULATOR</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Card 1: Voltcare (Primary Flagship) -->
+        <article class="project-card sheen-card featured-olive reveal" data-cursor="Simulate">
+          <div class="project-card-content">
+            <span class="project-kicker">DEC 2025 – FEB 2026 • TECH STALL</span>
+            <h3>VOLTCARE</h3>
+            <p class="project-sub">FLUTTER, DART &amp; FIREBASE</p>
+            <p class="project-summary">
+              Smart electricity monitoring and usage management mobile application with cloud backend sync and a clean, user-friendly interface.
+            </p>
+          </div>
+
+          <div class="project-visual-mini">
+            <div class="mini-phone">
+              <div class="mini-phone-top">
+                <span>⚡ Voltcare</span>
+                <span class="live-dot">LIVE</span>
+              </div>
+              <div class="mini-metric">1.85 <small>kW</small></div>
+              <svg class="mini-wave" viewBox="0 0 180 42" fill="none" aria-hidden="true">
+                <path d="M2 34 C30 28, 45 14, 75 20 C105 26, 125 8, 178 14" stroke="#E5DEC9" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <button type="button" class="circle-arrow-btn" id="card-sim-trigger" aria-label="Open interactive Voltcare preview">
+            ↗
+          </button>
+        </article>
+
+        <!-- Card 2: Python Internship -->
+        <article class="project-card sheen-card dark-slate reveal" data-delay="90" data-cursor="Inspect">
+          <div class="project-card-content">
+            <span class="project-kicker">DEC 2023 – JAN 2024 • INTERNSHIP</span>
+            <h3>PYTHON<br />TRAINING</h3>
+            <p class="project-sub">ICT ACADEMY OF KERALA</p>
+            <p class="project-summary">
+              Practical training focused on core Python programming concepts, structured problem-solving, and hands-on coding exercises.
+            </p>
+          </div>
+
+          <div class="project-code-snippet" aria-hidden="true">
+            <code>def solve_cleanly(data):</code>
+            <code>&nbsp;&nbsp;return sorted(set(data))</code>
+          </div>
+
+          <a href="#journey" class="circle-arrow-btn" aria-label="View internship in journey">
+            ↗
+          </a>
+        </article>
+
+        <!-- Card 3: Web & UI/UX Design -->
+        <article class="project-card sheen-card warm-sand reveal" data-delay="180" data-cursor="View">
+          <div class="project-card-content">
+            <span class="project-kicker">WEB &amp; UI/UX CRAFT</span>
+            <h3>WEB DESIGN<br />SYSTEMS</h3>
+            <p class="project-sub">HTML, CSS &amp; UI/UX BASICS</p>
+            <p class="project-summary">
+              Responsive web layout engineering and clean interface design grounded in formal web designing training and DSA fundamentals.
+            </p>
+          </div>
+
+          <div class="project-wireframe" aria-hidden="true">
+            <div class="wf-bar"></div>
+            <div class="wf-cols">
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <a href="#skills" class="circle-arrow-btn dark-circle" aria-label="View web skills">
+            ↗
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== TOOLS & TECHNOLOGIES + ABOUT ME ==================== -->
+    <section id="about" class="section container">
+      <div class="split-editorial">
+        <!-- Left Column: Tools & Technologies Medallions -->
+        <div id="skills" class="tools-column reveal">
+          <div class="col-head-line">
+            <h2 class="col-title">TOOLS &amp; TECHNOLOGIES</h2>
+            <span class="rule" aria-hidden="true"></span>
+          </div>
+
+          <div class="skill-filter-row" role="group" aria-label="Filter tools and skills">
+            <button type="button" class="ed-filter active" data-tool-filter="all">All</button>
+            <button type="button" class="ed-filter" data-tool-filter="dev">Mobile &amp; Code</button>
+            <button type="button" class="ed-filter" data-tool-filter="web">Web &amp; Design</button>
+            <button type="button" class="ed-filter" data-tool-filter="core">CS &amp; Security</button>
+          </div>
+
+          <div class="medallion-grid" id="medallion-grid">
+            <div class="medallion-item" data-tool-cat="dev">
+              <div class="medallion" data-cursor="Flutter">Fl</div>
+              <span>FLUTTER</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="dev">
+              <div class="medallion" data-cursor="Dart">Da</div>
+              <span>DART</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="dev">
+              <div class="medallion" data-cursor="Firebase">Fb</div>
+              <span>FIREBASE</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="dev">
+              <div class="medallion" data-cursor="Python">Py</div>
+              <span>PYTHON</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="web">
+              <div class="medallion" data-cursor="HTML">H5</div>
+              <span>HTML</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="web">
+              <div class="medallion" data-cursor="CSS">C3</div>
+              <span>CSS</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="web">
+              <div class="medallion" data-cursor="UI/UX">Ux</div>
+              <span>UI/UX BASICS</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="core">
+              <div class="medallion" data-cursor="OOP">Op</div>
+              <span>OOP &amp; DSA</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="core">
+              <div class="medallion" data-cursor="Security">Cs</div>
+              <span>CYBERSECURITY</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="dev">
+              <div class="medallion" data-cursor="Git">Gt</div>
+              <span>GIT</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="dev">
+              <div class="medallion" data-cursor="VS Code">Vs</div>
+              <span>VS CODE</span>
+            </div>
+            <div class="medallion-item" data-tool-cat="web">
+              <div class="medallion" data-cursor="Sublime">St</div>
+              <span>SUBLIME TEXT</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: About Me + Secondary Botanical Arch -->
+        <div class="about-column reveal" data-delay="120">
+          <div class="about-grid">
+            <div class="about-text-block">
+              <div class="col-head-line">
+                <h2 class="col-title">ABOUT ME <span class="sparkle-gold">✦</span></h2>
+              </div>
+              <p class="about-copy">
+                I’m a Computer Science graduate currently pursuing a Master of Computer Applications (MCA) at <strong>Amrita Vishwa Vidyapeetham, Amritapuri</strong>. With a strong foundation in Python, Dart, Flutter, web technologies, OOP, and data structures &amp; algorithms, I enjoy turning practical ideas into clean, user-friendly software.
+              </p>
+              <p class="about-copy">
+                Whether presenting <strong>Voltcare</strong> at Tech Stall or sharpening my problem-solving skills through continuous coursework, I bring curiosity, precision, and dedication to every project.
+              </p>
+              <div class="signature" aria-label="Signature: V R Sujitha">V R Sujitha</div>
+            </div>
+
+            <!-- Secondary Arched Aesthetic Accent -->
+            <div class="mini-arch-card parallax-el" data-speed="0.06" aria-hidden="true">
+              <svg viewBox="0 0 180 240" class="botanical-vase-svg" fill="none">
+                <rect width="180" height="240" fill="#E6E1D6" />
+                <!-- Warm sunlight diagonal bands -->
+                <path d="M0 35 L180 115 L180 155 L0 75 Z" fill="#FAF7F0" fill-opacity="0.48" />
+                <path d="M0 105 L180 185 L180 210 L0 130 Z" fill="#FAF7F0" fill-opacity="0.35" />
+                <!-- Delicate stems -->
+                <path d="M90 142 C88 105, 76 74, 62 42" stroke="#5E6856" stroke-width="1.6" />
+                <path d="M90 142 C94 102, 108 72, 124 46" stroke="#5E6856" stroke-width="1.5" />
+                <path d="M90 142 C90 98, 92 68, 94 34" stroke="#4A5443" stroke-width="1.5" />
+                <circle cx="62" cy="42" r="3.5" fill="#B69B74" />
+                <circle cx="72" cy="64" r="2.8" fill="#5E6856" />
+                <circle cx="94" cy="34" r="3.2" fill="#5E6856" />
+                <circle cx="104" cy="58" r="2.8" fill="#B69B74" />
+                <circle cx="124" cy="46" r="3.5" fill="#5E6856" />
+                <!-- Ceramic Vase -->
+                <path d="M68 142 L112 142 L122 198 C123 208, 114 214, 90 214 C66 214, 57 208, 58 198 Z" fill="#C7C1B2" />
+                <ellipse cx="90" cy="142" rx="22" ry="4" fill="#A9A292" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACADEMIC & ENGINEERING JOURNEY (01–05 RAIL) ==================== -->
+    <section id="journey" class="section container">
+      <div class="centered-head reveal">
+        <span class="hairline-wing" aria-hidden="true"></span>
+        <h2 class="section-serif-sm">MY ACADEMIC &amp; BUILD JOURNEY</h2>
+        <span class="hairline-wing" aria-hidden="true"></span>
+      </div>
+
+      <div class="process-rail" id="process-rail">
+        <div class="rail-line" aria-hidden="true">
+          <div class="rail-fill" id="rail-fill"></div>
+        </div>
+
+        <article class="process-step reveal">
+          <span class="step-num">01</span>
+          <div class="step-medallion" aria-hidden="true">🎓</div>
+          <h3>MCA CANDIDATE</h3>
+          <p class="step-meta">2026 – PRESENT</p>
+          <p class="step-desc">Master of Computer Applications at Amrita Vishwa Vidyapeetham, Amritapuri, Kerala.</p>
+        </article>
+
+        <article class="process-step reveal" data-delay="70">
+          <span class="step-num">02</span>
+          <div class="step-medallion" aria-hidden="true">⚡</div>
+          <h3>VOLTCARE</h3>
+          <p class="step-meta">DEC 2025 – FEB 2026</p>
+          <p class="step-desc">Built &amp; presented electricity monitoring mobile app at Tech Stall using Flutter, Dart &amp; Firebase.</p>
+        </article>
+
+        <article class="process-step reveal" data-delay="140">
+          <span class="step-num">03</span>
+          <div class="step-medallion" aria-hidden="true">💻</div>
+          <h3>B.SC. COMPUTER SCIENCE</h3>
+          <p class="step-meta">2023 – 2026</p>
+          <p class="step-desc">Completed undergraduate Computer Science studies at MES Kalladi College, Mannarkkad, Palakkad.</p>
+        </article>
+
+        <article class="process-step reveal" data-delay="210">
+          <span class="step-num">04</span>
+          <div class="step-medallion" aria-hidden="true">🐍</div>
+          <h3>PYTHON INTERNSHIP</h3>
+          <p class="step-meta">DEC 2023 – JAN 2024</p>
+          <p class="step-desc">Practical Python programming training &amp; coding exposure at ICT Academy of Kerala.</p>
+        </article>
+
+        <article class="process-step reveal" data-delay="280">
+          <span class="step-num">05</span>
+          <div class="step-medallion" aria-hidden="true">📘</div>
+          <h3>HIGHER SECONDARY (+2)</h3>
+          <p class="step-meta">FOUNDATION</p>
+          <p class="step-desc">Completed Higher Secondary education at DBHSS Higher Secondary School, Mannarkkad, Palakkad.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS EDITORIAL SHELF ==================== -->
+    <section id="certifications" class="section container">
+      <div class="section-header-row reveal">
+        <div>
+          <span class="eyebrow">VERIFIED TRAINING</span>
+          <h2 class="section-serif">CERTIFICATIONS <span class="sparkle-gold">✦</span></h2>
+        </div>
+        <div class="skill-filter-row" role="group" aria-label="Filter certifications">
+          <button type="button" class="ed-filter active" data-cert-filter="all">All (5)</button>
+          <button type="button" class="ed-filter" data-cert-filter="dev">Flutter &amp; Python</button>
+          <button type="button" class="ed-filter" data-cert-filter="web">Web &amp; IT</button>
+          <button type="button" class="ed-filter" data-cert-filter="sec">Cybersecurity</button>
+        </div>
+      </div>
+
+      <div class="cert-editorial-grid" id="cert-grid">
+        <article class="cert-ed-card sheen-card reveal" data-cert-cat="dev">
+          <span class="cert-period">APR 2025 – MAY 2025</span>
+          <h3>Flutter Development Certificate</h3>
+          <p>Flutter.schools, ICT Academy of Kerala</p>
+        </article>
+
+        <article class="cert-ed-card sheen-card reveal" data-cert-cat="sec" data-delay="60">
+          <span class="cert-period">DEC 2025 – JAN 2026</span>
+          <h3>Cyber Security for Beginner</h3>
+          <p>ASAP, Trivandrum, Kerala</p>
+        </article>
+
+        <article class="cert-ed-card sheen-card reveal" data-cert-cat="web" data-delay="120">
+          <span class="cert-period">2024 – 2025</span>
+          <h3>Certificate Course in Emerging Trends in IT</h3>
+          <p>MES Kalladi College</p>
+        </article>
+
+        <article class="cert-ed-card sheen-card reveal" data-cert-cat="web" data-delay="180">
+          <span class="cert-period">2023 – 2024</span>
+          <h3>Certificate Course in Web Designing</h3>
+          <p>MES Kalladi College</p>
+        </article>
+
+        <article class="cert-ed-card sheen-card reveal" data-cert-cat="dev" data-delay="240">
+          <span class="cert-period">DEC 2023 – JAN 2024</span>
+          <h3>Python Programming Certificate</h3>
+          <p>ICT Academy of Kerala</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== OLIVE EDITORIAL STATEMENT & CONTACT BAND ==================== -->
+    <section id="contact" class="olive-cta-band">
+      <div class="container olive-band-grid reveal">
+        <!-- Left Quote / Rotating Highlights -->
+        <div class="quote-panel">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <div>
+            <p class="quote-text" id="quote-text">
+              Focused on applying Computer Science fundamentals, Flutter mobile architecture, and clean UI/UX principles to build practical, user-friendly technology solutions.
+            </p>
+            <p class="quote-author" id="quote-author">— V R SUJITHA • MCA CANDIDATE, AMRITAPURI</p>
+            <div class="quote-dots" role="tablist" aria-label="Highlights">
+              <button type="button" class="q-dot active" data-quote="0" aria-label="Highlight 1"></button>
+              <button type="button" class="q-dot" data-quote="1" aria-label="Highlight 2"></button>
+              <button type="button" class="q-dot" data-quote="2" aria-label="Highlight 3"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right CTA -->
+        <div class="cta-panel">
+          <div class="cta-mail-badge" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </div>
+          <div>
+            <h2 class="cta-title">LET’S CREATE<br />SOMETHING IMPACTFUL</h2>
+            <p class="cta-sub">Open to internships, software collaborations, and innovative mobile or web projects.</p>
+            <div class="cta-btn-row">
+              <button type="button" class="btn-ivory magnetic" id="open-contact-modal" data-cursor="Message">
+                <span>GET IN TOUCH</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <button
+                type="button"
+                class="btn-ivory-ghost copy-btn"
+                data-copy="sujivr2004@gmail.com"
+                data-label="Email"
+                data-cursor="Copy"
+              >
+                COPY EMAIL
+              </button>
+              <a
+                href="https://github.com/suji-6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ivory-ghost"
+                data-cursor="GitHub"
+              >
+                GITHUB (@SUJI-6) ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== EDITORIAL FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <span class="monogram small"><span>V</span><span class="mono-s">S</span></span>
+        <p class="footer-tagline">DESIGNING &amp; DEVELOPING<br />THOUGHTFUL SOFTWARE.</p>
+      </div>
+
+      <div class="footer-contact-info">
+        <a href="mailto:sujivr2004@gmail.com" class="footer-info-row">
+          <span aria-hidden="true">✉</span>
+          <span>sujivr2004@gmail.com</span>
+        </a>
+        <a
+          href="https://github.com/suji-6"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-info-row"
+        >
+          <span aria-hidden="true">⌥</span>
+          <span>github.com/suji-6</span>
+        </a>
+        <div class="footer-info-row">
+          <span aria-hidden="true">⌖</span>
+          <span>Kerala, India</span>
+        </div>
+      </div>
+
+      <div class="footer-socials">
+        <a
+          href="https://github.com/suji-6"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-circle"
+          aria-label="GitHub (suji-6)"
+          data-cursor="GitHub"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.38 7.86 10.9.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/v-r-sujitha-b145283a5"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-circle"
+          aria-label="LinkedIn"
+          data-cursor="LinkedIn"
+        >in</a>
+        <a
+          href="mailto:sujivr2004@gmail.com"
+          class="social-circle"
+          aria-label="Email"
+          data-cursor="Email"
+        >@</a>
+        <a
+          href="assets/VR_Sujitha_Resume.pdf"
+          download="V_R_Sujitha_Resume.pdf"
+          class="social-circle"
+          aria-label="Download Resume PDF"
+          data-cursor="PDF"
+        >CV</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="year">2026</span> V R SUJITHA. ALL RIGHTS RESERVED.</span>
+        <a href="#hero">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE VOLTCARE SIMULATOR MODAL ==================== -->
+  <div class="modal-backdrop" id="voltcare-modal" aria-hidden="true">
+    <div class="modal-card voltcare-modal-card" role="dialog" aria-modal="true" aria-labelledby="vc-modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">INTERACTIVE CONCEPT PREVIEW</span>
+          <h3 id="vc-modal-title" class="modal-serif">Voltcare — Flutter &amp; Firebase Simulator</h3>
+        </div>
+        <button type="button" class="modal-close" id="close-voltcare-modal" aria-label="Close simulator">✕</button>
+      </div>
+
+      <div class="vc-modal-body">
+        <div class="phone-frame">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-screen">
+            <div class="vc-topbar">
+              <div>
+                <span class="vc-app-name">⚡ Voltcare</span>
+                <span class="vc-sync-status">Firebase Sync • Live</span>
+              </div>
+              <span class="vc-badge" id="vc-efficiency-badge">Optimal</span>
+            </div>
+
+            <div class="vc-tabs" role="tablist">
+              <button type="button" class="vc-tab active" data-vc-tab="monitor" role="tab" aria-selected="true">Monitor</button>
+              <button type="button" class="vc-tab" data-vc-tab="telemetry" role="tab" aria-selected="false">Firebase Log</button>
+            </div>
+
+            <div class="vc-panel active" id="vc-panel-monitor">
+              <div class="vc-hero-metric">
+                <div>
+                  <span class="vc-metric-label">Current Load</span>
+                  <div class="vc-metric-val"><span id="vc-kw">1.85</span> <small>kW</small></div>
+                </div>
+                <div class="vc-cost-box">
+                  <span class="vc-metric-label">Est. Daily Cost</span>
+                  <div class="vc-cost-val" id="vc-cost">₹96</div>
+                </div>
+              </div>
+
+              <div class="vc-chart-card">
+                <div class="vc-chart-head">
+                  <span>Usage Curve (kWh)</span>
+                  <span class="mono" id="vc-daily-kwh">14.8 kWh/day</span>
+                </div>
+                <svg class="vc-sparkline" viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="vcGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#B69B74" stop-opacity="0.45" />
+                      <stop offset="100%" stop-color="#B69B74" stop-opacity="0.0" />
+                    </linearGradient>
+                  </defs>
+                  <path id="vc-area" d="" fill="url(#vcGrad)"></path>
+                  <path id="vc-line" d="" fill="none" stroke="#E5DEC9" stroke-width="2.5" stroke-linecap="round"></path>
+                </svg>
+              </div>
+
+              <div class="vc-devices-label">Tap appliances to simulate live usage</div>
+              <div class="vc-device-list">
+                <button type="button" class="vc-device active" data-kw="1.20" data-name="Air Conditioner">
+                  <span class="vc-dev-info">
+                    <strong>Air Conditioner</strong>
+                    <small>1.20 kW • Living Room</small>
+                  </span>
+                  <span class="vc-switch" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="vc-device active" data-kw="0.45" data-name="Refrigerator">
+                  <span class="vc-dev-info">
+                    <strong>Refrigerator</strong>
+                    <small>0.45 kW • Kitchen</small>
+                  </span>
+                  <span class="vc-switch" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="vc-device active" data-kw="0.20" data-name="Study Workstation">
+                  <span class="vc-dev-info">
+                    <strong>Study Workstation</strong>
+                    <small>0.20 kW • Desk Setup</small>
+                  </span>
+                  <span class="vc-switch" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="vc-device" data-kw="1.50" data-name="Water Heater">
+                  <span class="vc-dev-info">
+                    <strong>Water Heater</strong>
+                    <small>1.50 kW • Utility</small>
+                  </span>
+                  <span class="vc-switch" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="vc-panel" id="vc-panel-telemetry">
+              <div class="vc-log-header">
+                <span>Firestore Telemetry Stream</span>
+                <span class="mono">voltcare-db</span>
+              </div>
+              <div class="vc-log-feed" id="vc-log-feed">
+                <div class="vc-log-item">
+                  <span class="log-tag">SYNC</span>
+                  <span>Connected to Firebase Realtime instance</span>
+                </div>
+                <div class="vc-log-item">
+                  <span class="log-tag">READ</span>
+                  <span>Loaded 4 circuit nodes (Flutter StreamBuilder)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CONTACT COMPOSER MODAL ==================== -->
+  <div class="modal-backdrop" id="contact-modal" aria-hidden="true">
+    <div class="modal-card contact-modal-card" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">DIRECT MESSAGE</span>
+          <h3 id="contact-modal-title" class="modal-serif">Write to V R Sujitha</h3>
+        </div>
+        <button type="button" class="modal-close" id="close-contact-modal" aria-label="Close message composer">✕</button>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <label class="field">
+          <span>YOUR NAME</span>
+          <input type="text" id="msg-name" placeholder="Recruiter / Collaborator" required />
+        </label>
+        <label class="field">
+          <span>SUBJECT</span>
+          <input type="text" id="msg-subject" placeholder="Internship / Project Opportunity" required />
+        </label>
+        <label class="field">
+          <span>MESSAGE</span>
+          <textarea id="msg-body" rows="4" placeholder="Write a brief message..." required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn-editorial">
+            <span>OPEN IN EMAIL APP</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="btn-outline" id="copy-composed-btn">COPY MESSAGE</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
