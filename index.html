@@ -482,34 +482,98 @@
       </div>
 
       <div class="cert-editorial-grid" id="cert-grid">
-        <article class="cert-ed-card sheen-card reveal" data-cert-cat="dev">
-          <span class="cert-period">APR 2025 – MAY 2025</span>
-          <h3>Flutter Development Certificate</h3>
-          <p>Flutter.schools, ICT Academy of Kerala</p>
+        <article
+          class="cert-ed-card sheen-card reveal"
+          data-cert-cat="dev"
+          data-cert-type="pdf"
+          data-cert-src="assets/certificates/flutter-development.pdf"
+          data-cert-title="Flutter App Development — Certificate of Internship"
+          data-cert-meta="ICT Academy of Kerala • 29 Apr 2025 – 29 May 2025 • Issued 16 Jun 2025"
+        >
+          <div class="cert-card-body">
+            <span class="cert-period">29 APR 2025 – 29 MAY 2025</span>
+            <h3>Flutter App Development</h3>
+            <p>ICT Academy of Kerala (1-Month Internship)</p>
+            <div class="cert-footer-row">
+              <button type="button" class="cert-view-btn" data-cursor="View">VIEW CERTIFICATE ↗</button>
+            </div>
+          </div>
         </article>
 
-        <article class="cert-ed-card sheen-card reveal" data-cert-cat="sec" data-delay="60">
-          <span class="cert-period">DEC 2025 – JAN 2026</span>
-          <h3>Cyber Security for Beginner</h3>
-          <p>ASAP, Trivandrum, Kerala</p>
+        <article
+          class="cert-ed-card sheen-card reveal"
+          data-cert-cat="sec"
+          data-delay="60"
+          data-cert-type="image"
+          data-cert-src="assets/certificates/cyber-security.jpg"
+          data-cert-title="Cyber Security for Beginner"
+          data-cert-meta="ASAP Kerala, Thiruvananthapuram • 24 Dec 2025 – 14 Jan 2026 • Cert No: ASAP-CSFB1-26033"
+        >
+          <div class="cert-card-body">
+            <span class="cert-period">24 DEC 2025 – 14 JAN 2026</span>
+            <h3>Cyber Security for Beginner</h3>
+            <p>ASAP Kerala, Trivandrum • Cert No: ASAP-CSFB1-26033</p>
+            <div class="cert-footer-row">
+              <button type="button" class="cert-view-btn" data-cursor="View">VIEW CERTIFICATE ↗</button>
+            </div>
+          </div>
         </article>
 
-        <article class="cert-ed-card sheen-card reveal" data-cert-cat="web" data-delay="120">
-          <span class="cert-period">2024 – 2025</span>
-          <h3>Certificate Course in Emerging Trends in IT</h3>
-          <p>MES Kalladi College</p>
+        <article
+          class="cert-ed-card sheen-card reveal"
+          data-cert-cat="web"
+          data-delay="120"
+          data-cert-type="pdf"
+          data-cert-src="assets/certificates/emerging-trends-it.pdf"
+          data-cert-title="Certificate Course in Emerging Trends in IT"
+          data-cert-meta="MES Kalladi College, Mannarkkad • 2024–25 • Cert No: CMS2402/2024-25/033"
+        >
+          <div class="cert-card-body">
+            <span class="cert-period">2024 – 2025 • 17 MAR 2025</span>
+            <h3>Emerging Trends in IT</h3>
+            <p>MES Kalladi College • Cert No: CMS2402/2024-25/033</p>
+            <div class="cert-footer-row">
+              <button type="button" class="cert-view-btn" data-cursor="View">VIEW CERTIFICATE ↗</button>
+            </div>
+          </div>
         </article>
 
-        <article class="cert-ed-card sheen-card reveal" data-cert-cat="web" data-delay="180">
-          <span class="cert-period">2023 – 2024</span>
-          <h3>Certificate Course in Web Designing</h3>
-          <p>MES Kalladi College</p>
+        <article
+          class="cert-ed-card sheen-card reveal"
+          data-cert-cat="web"
+          data-delay="180"
+          data-cert-type="image"
+          data-cert-src="assets/certificates/web-designing.png"
+          data-cert-title="Certificate Course in Web Designing"
+          data-cert-meta="MES Kalladi College, Mannarkkad • 2023–24 • Cert No: CMS2301/2023-24/033"
+        >
+          <div class="cert-card-body">
+            <span class="cert-period">2023 – 2024 • 31 MAR 2024</span>
+            <h3>Web Designing</h3>
+            <p>MES Kalladi College • Cert No: CMS2301/2023-24/033</p>
+            <div class="cert-footer-row">
+              <button type="button" class="cert-view-btn" data-cursor="View">VIEW CERTIFICATE ↗</button>
+            </div>
+          </div>
         </article>
 
-        <article class="cert-ed-card sheen-card reveal" data-cert-cat="dev" data-delay="240">
-          <span class="cert-period">DEC 2023 – JAN 2024</span>
-          <h3>Python Programming Certificate</h3>
-          <p>ICT Academy of Kerala</p>
+        <article
+          class="cert-ed-card sheen-card reveal"
+          data-cert-cat="dev"
+          data-delay="240"
+          data-cert-type="image"
+          data-cert-src="assets/certificates/python-programming.jpg"
+          data-cert-title="Internship Training in Python Programming"
+          data-cert-meta="ICT Academy of Kerala &amp; MES Kalladi College • 26 Dec 2023 – 19 Jan 2024"
+        >
+          <div class="cert-card-body">
+            <span class="cert-period">26 DEC 2023 – 19 JAN 2024</span>
+            <h3>Python Programming Internship</h3>
+            <p>ICT Academy of Kerala &amp; MES Kalladi College</p>
+            <div class="cert-footer-row">
+              <button type="button" class="cert-view-btn" data-cursor="View">VIEW CERTIFICATE ↗</button>
+            </div>
+          </div>
         </article>
       </div>
     </section>
@@ -791,6 +855,31 @@
           <button type="button" class="btn-outline" id="copy-composed-btn">COPY MESSAGE</button>
         </div>
       </form>
+    </div>
+  </div>
+
+  <!-- ==================== CERTIFICATE LIGHTBOX MODAL ==================== -->
+  <div class="modal-backdrop" id="cert-modal" aria-hidden="true">
+    <div class="modal-card cert-modal-card" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="cert-modal-meta">VERIFIED CREDENTIAL</span>
+          <h3 id="cert-modal-title" class="modal-serif">Certificate</h3>
+        </div>
+        <button type="button" class="modal-close" id="close-cert-modal" aria-label="Close certificate viewer">✕</button>
+      </div>
+
+      <div class="cert-modal-stage" id="cert-modal-stage"></div>
+
+      <div class="cert-modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-editorial" id="cert-open-link">
+          <span>OPEN FULL FILE</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a href="#" download class="btn-outline" id="cert-download-link">
+          <span>DOWNLOAD</span>
+        </a>
+      </div>
     </div>
   </div>
 

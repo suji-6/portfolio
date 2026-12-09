@@ -316,6 +316,14 @@ function initModalsAndVoltcare() {
   const openContactBtn = document.getElementById('open-contact-modal');
   const closeContactBtn = document.getElementById('close-contact-modal');
 
+  const certModal = document.getElementById('cert-modal');
+  const closeCertBtn = document.getElementById('close-cert-modal');
+  const certTitleEl = document.getElementById('cert-modal-title');
+  const certMetaEl = document.getElementById('cert-modal-meta');
+  const certStageEl = document.getElementById('cert-modal-stage');
+  const certOpenLink = document.getElementById('cert-open-link');
+  const certDownloadLink = document.getElementById('cert-download-link');
+
   function toggleModal(modal, state) {
     if (!modal) return;
     modal.classList.toggle('open', state);
@@ -334,10 +342,55 @@ function initModalsAndVoltcare() {
     if (e.target === contactModal) toggleModal(contactModal, false);
   });
 
+  document.querySelectorAll('#cert-grid .cert-ed-card').forEach((card) => {
+    card.addEventListener('click', () => {
+      const type = card.getAttribute('data-cert-type');
+      const src = card.getAttribute('data-cert-src') || '';
+      const title = card.getAttribute('data-cert-title') || 'Certificate';
+      const meta = card.getAttribute('data-cert-meta') || 'VERIFIED CREDENTIAL';
+
+      if (certTitleEl) certTitleEl.textContent = title;
+      if (certMetaEl) certMetaEl.textContent = meta;
+      if (certOpenLink) certOpenLink.setAttribute('href', src);
+      if (certDownloadLink) certDownloadLink.setAttribute('href', src);
+
+      if (certStageEl) {
+        certStageEl.innerHTML = '';
+        if (type === 'pdf') {
+          const frame = document.createElement('iframe');
+          frame.className = 'cert-pdf-frame';
+          frame.src = `${src}#toolbar=0&navpanes=0`;
+          frame.title = title;
+          certStageEl.appendChild(frame);
+        } else {
+          const img = document.createElement('img');
+          img.className = 'cert-modal-img';
+          img.src = src;
+          img.alt = title;
+          certStageEl.appendChild(img);
+        }
+      }
+      toggleModal(certModal, true);
+    });
+  });
+
+  closeCertBtn?.addEventListener('click', () => {
+    toggleModal(certModal, false);
+    if (certStageEl) certStageEl.innerHTML = '';
+  });
+  certModal?.addEventListener('click', (e) => {
+    if (e.target === certModal) {
+      toggleModal(certModal, false);
+      if (certStageEl) certStageEl.innerHTML = '';
+    }
+  });
+
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       toggleModal(vcModal, false);
       toggleModal(contactModal, false);
+      toggleModal(certModal, false);
+      if (certStageEl) certStageEl.innerHTML = '';
     }
   });
 

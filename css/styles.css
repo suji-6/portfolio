@@ -1086,25 +1086,35 @@ textarea {
 
 .cert-ed-card {
   position: relative;
-  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
   background: var(--bg-card);
   border: 1px solid var(--hairline);
   overflow: hidden;
-  transition: transform 0.35s var(--ease-luxury), border-color 0.3s ease;
+  cursor: pointer;
+  transition: transform 0.35s var(--ease-luxury), border-color 0.3s ease, box-shadow 0.35s ease;
 }
 
 .cert-ed-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-5px);
   border-color: var(--gold);
+  box-shadow: var(--shadow-editorial);
+}
+
+.cert-card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .cert-period {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   letter-spacing: 0.08em;
   color: var(--gold);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.4rem;
 }
 
 .cert-ed-card h3 {
@@ -1112,13 +1122,36 @@ textarea {
   font-size: 1.32rem;
   font-weight: 600;
   line-height: 1.2;
-  margin: 0 0 0.4rem;
+  margin: 0 0 0.35rem;
 }
 
 .cert-ed-card p {
-  margin: 0;
-  font-size: 0.82rem;
+  margin: 0 0 1rem;
+  font-size: 0.8rem;
   color: var(--ink-soft);
+  flex: 1;
+}
+
+.cert-footer-row {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--hairline);
+}
+
+.cert-view-btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--olive-deep);
+  cursor: pointer;
+  transition: color 0.2s ease, letter-spacing 0.25s ease;
+}
+
+.cert-ed-card:hover .cert-view-btn {
+  color: var(--ink);
+  letter-spacing: 0.17em;
 }
 
 /* ==================== OLIVE CTA BAND ==================== */
@@ -1365,6 +1398,42 @@ textarea {
   border: 1px solid var(--gold-soft);
   padding: 1.65rem;
   box-shadow: var(--shadow-editorial);
+}
+
+.cert-modal-card {
+  width: min(860px, 100%);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.cert-modal-stage {
+  background: var(--bg-sand);
+  border: 1px solid var(--hairline);
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  max-height: 62vh;
+  margin-bottom: 1.1rem;
+}
+
+.cert-modal-img {
+  max-width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+}
+
+.cert-pdf-frame {
+  width: 100%;
+  height: 58vh;
+  border: 0;
+  background: #ffffff;
+}
+
+.cert-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
 }
 
 .modal-header {
